@@ -1,0 +1,88 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Heart - Customized Gifts</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #faf7ff; color: #3a2a4e; }
+    header { background: #6a0dad; color: white; padding: 20px; text-align: center; }
+    nav { background: #ffffff; padding: 10px; display: flex; justify-content: center; gap: 20px; }
+    nav a { text-decoration: none; color: #6a0dad; font-weight: bold; }
+    section { padding: 40px; }
+    h2 { color: #6a0dad; }
+    .gallery img { width: 150px; margin: 10px; border-radius: 10px; }
+    .product { border: 1px solid #ddd; padding: 10px; margin: 10px; border-radius: 10px; background: white; }
+    button { background: #6a0dad; color: white; padding: 8px 15px; border: none; border-radius: 8px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Happy Heart</h1>
+    <p>Customized Gift Store</p>
+  </header>  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#orders">Orders</a>
+    <a href="#dispatch">Dispatch</a>
+    <a href="#contact">Contact</a>
+  </nav>  <section id="home">
+    <h2>Welcome to Happy Heart</h2>
+    <p>Your one‑stop place for personalized and memorable gifts.</p>
+  </section>  <section id="about">
+    <h2>About Us</h2>
+    <p>We create thoughtful, unique, handcrafted customized gifts for every occasion.</p>
+  </section>  <section id="services">
+    <h2>Our Services</h2>
+    <ul>
+      <li>Photo Frames</li>
+      <li>Gift Hampers</li>
+      <li>Customized Mugs</li>
+      <li>LED Gifts</li>
+      <li>Message Bottles</li>
+    </ul>
+  </section>  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="https://via.placeholder.com/150" />
+      <img src="https://via.placeholder.com/150" />
+      <img src="https://via.placeholder.com/150" />
+    </div>
+  </section>  <section id="pricing">
+    <h2>Pricing</h2>
+    <div class="product">
+      <h3>Custom Photo Frame</h3>
+      <p>₹499</p>
+      <button onclick="addToCart('Photo Frame', 499)">Add to Cart</button>
+    </div>
+    <div class="product">
+      <h3>Customized Mug</h3>
+      <p>₹299</p>
+      <button onclick="addToCart('Mug', 299)">Add to Cart</button>
+    </div>
+  </section>  <section id="orders">
+    <h2>Total Orders</h2>
+    <ul id="orderList"></ul>
+  </section>  <section id="dispatch">
+    <h2>Dispatch List</h2>
+    <ul id="dispatchList"></ul>
+  </section>  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: happyheart@gifts.com</p>
+    <p>Phone: +91 98765 43210</p>
+  </section>  <script>
+    let orders = [];
+
+    function addToCart(item, price) {
+      const entry = ${item} - ₹${price};
+      orders.push(entry);
+
+      const list = document.getElementById('orderList');
+      const li = document.createElement('li');
+      li.textContent = entry;
+      list.appendChild(li);
+    }
+  </script></body>
+</html>
